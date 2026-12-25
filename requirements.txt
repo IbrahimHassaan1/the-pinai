@@ -1,0 +1,6 @@
+# Pinned per Constitution V (Reproducibility) — versions validated on this machine
+opencv-python==4.13.0
+numpy==2.4.4
+torch==2.10.0
+openai-whisper==20250625
+pytest==9.0.2

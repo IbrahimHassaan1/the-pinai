@@ -1,0 +1,20 @@
+{
+  "status": "done",
+  "title_id": "Talking.Title.2024.1080p.x265",
+  "video_path": "_qs_out\\render1\\Talking.Title.2024.1080p.x265_subtitled.mp4",
+  "srt_path": "_qs_out\\render1\\Talking.Title.2024.1080p.x265.srt",
+  "manifest_path": "_qs_out\\render1\\Talking.Title.2024.1080p.x265.manifest.json",
+  "width": 128,
+  "height": 128,
+  "fps": 24.0,
+  "audio_included": true,
+  "enhanced": false,
+  "segment_count": 2,
+  "source_mode": "user_sidecar",
+  "stage_timings_s": {
+    "probe": 0.225,
+    "srt-read": 0.002,
+    "render": 0.138,
+    "mux": 0.594
+  }
+}

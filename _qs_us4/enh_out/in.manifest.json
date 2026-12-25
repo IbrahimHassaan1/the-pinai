@@ -1,0 +1,20 @@
+{
+  "status": "done",
+  "title_id": "in",
+  "video_path": "_qs_us4\\enh_out\\in_subtitled.mp4",
+  "srt_path": "_qs_us4\\enh_out\\in.srt",
+  "manifest_path": "_qs_us4\\enh_out\\in.manifest.json",
+  "width": 48,
+  "height": 48,
+  "fps": 24.0,
+  "audio_included": true,
+  "enhanced": true,
+  "segment_count": 1,
+  "source_mode": "user_sidecar",
+  "stage_timings_s": {
+    "probe": 0.161,
+    "srt-read": 0.001,
+    "render": 0.344,
+    "mux": 0.349
+  }
+}
